@@ -48,7 +48,7 @@ They can be easily installed on your head within a matter of seconds. This way, 
 Hairpieces for women are excellent ways to achieve graceful appearances, especially if you are going to a lovely family gathering or any other event. 
 
 
-**How to Wear Hair Pieces for Women? **
+**How to Wear Hair Pieces for Women?**
 
 With the number of hair pieces on the market, pick the one that most suits you and goes well with your style. 
 
@@ -57,7 +57,7 @@ Generally, all hair pieces for women are designed to provide more volume and len
 Whether you are looking to wear a bun hairstyle or want to flaunt long hair, one essential tip to wearing hairpieces is to tie up your natural hair first. This will ensure a perfect installation of hairpieces without messing up your natural hair. 
 
 
-**You can easily wear hair pieces for women in these 3 easy steps: **
+**You can easily wear hair pieces for women in these 3 easy steps:**
 
 First, unclip all of the clips on your hairpieces.
 Then, place them on your head on whichever side you prefer.

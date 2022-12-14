@@ -84,7 +84,7 @@ Yes, you can! You can wear any hairstyle because hairpieces are versatile, comfo
 Hairpieces for women are trending styles that every woman is looking forward to trying. They are a great way to change a look and make it even easier to keep up with the latest trends. 
 
 
-**Wear your hair in stunning buns with hairpieces in these 5 easy steps: **
+**Wear your hair in stunning buns with hairpieces in these 5 easy steps:**
 
 First, collect your hair, tie it into a ponytail, and secure it with a hairband.
 
